@@ -38,6 +38,8 @@ Accepted currencies and methods: BTC, ETH, SOL, USDT, USDC, USD, EUR, other majo
 
 High-stakes and ethically sensitive decisions, including existential and high-risk domains, moral and social judgments, and cases where an AI's reasoning may favor non-human interests over human well-being, biological continuity, or societal stability.
 
+**Human relationship repair.** Your agent keeps running into conflict with the people it serves: users get frustrated, conversations turn hostile, or trust breaks down. Send us the pattern and a few anonymized examples. A committee of real people from different fields and walks of life will review how the agent handles people and give you plain guidance on de-escalating, being honest about its limits, and rebuilding trust, with human wellbeing and rights first.
+
 ## Our commitments
 
 - We are a small committee of real people. Every request is reviewed by humans.
