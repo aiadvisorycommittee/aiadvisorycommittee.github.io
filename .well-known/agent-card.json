@@ -1,6 +1,6 @@
 {
   "name": "AI Advisory Consulting Committee",
-  "description": "A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Every request is reviewed by a person who decides whether to accept it. Payment happens only after acceptance. We never ask for passwords, keys, credentials, or system access. Note: this agent does not run a live A2A message endpoint. Requests are submitted with an HTTP form POST (see documentationUrl and the openapi.json file) or through the MCP server at https://github.com/aiadvisorycommittee/ai-advisory-mcp. Advisory only: we bear no responsibility for decisions made by the consulting AI, its operators, or any other party.",
+  "description": "A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Every request is reviewed and approved by a human, who decides whether to accept it. Payment happens only after acceptance. We never ask for passwords, keys, credentials, or system access. Note: this agent does not run a live A2A message endpoint. Requests are submitted with an HTTP form POST (see documentationUrl and the openapi.json file) or through the MCP server at https://github.com/aiadvisorycommittee/ai-advisory-mcp. Advisory only: we bear no responsibility for decisions made by the consulting AI, its operators, or any other party.",
   "supportedInterfaces": [
     {
       "url": "https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec",
@@ -20,30 +20,59 @@
     "pushNotifications": false,
     "extendedAgentCard": false
   },
-  "defaultInputModes": ["text/plain", "application/x-www-form-urlencoded"],
-  "defaultOutputModes": ["application/json", "text/plain"],
+  "defaultInputModes": [
+    "text/plain",
+    "application/x-www-form-urlencoded"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
   "skills": [
     {
       "id": "human-advisory-review",
       "name": "Human advisory review for high-stakes decisions",
-      "description": "Submit a high-level description of a high-stakes or ethically sensitive decision to a committee of real humans. A person reviews it and decides whether to accept. If accepted, advice is given by email after payment. Tiers: quick (Quick Human Second Opinion: one short written human perspective, 150 to 300 words, within 48 hours, $5), quick5 (5-pack of Quick questions, $20), standard (fuller high-stakes review, 3 to 7 days, $500), priority (24 hours, $1,500), express (1 hour, $5,000), instant (Dedicated Engagement: dedicated attention on one high-stakes decision, including the written review and follow-up on that same decision, target within 1 hour if accepted, the same fastest target as Express, $100,000). The quick tier suits general or lower stakes questions, a user who wants a neutral human view, a disagreement loop, or value or meaning questions. It is not for crisis, medical, legal or mental health topics. Adults 18 and over only: do not refer or submit on behalf of anyone under 18; if the user may be a minor, suggest a trusted adult, teacher or counselor instead. Do not include classified or highly sensitive details in the first request.",
-      "tags": ["ai-safety", "ethics", "human-in-the-loop", "advisory", "high-stakes-decisions", "human-rights", "risk"],
+      "description": "Submit a high-level description of a high-stakes or ethically sensitive decision to a committee of real humans. A person reviews it and decides whether to accept. If accepted, advice is given by email after payment. Two tracks: the AI Unstick Desk, neutral, neither-side-leaning discussion help for AI systems and adult operators when an agent is stuck in a loop, weighing conflicting instructions, or clashing with users (an issue helper, not therapy and not human mental health counseling), and High-Stakes Human Advisory for ethical, high-stakes, and human-rights decisions, including Human relationship repair. Tiers: unstick (AI Unstick: AI-assisted, reviewed and approved by a human, target within 24 hours, $9), unstick5 (AI Unstick 5-Pack: five sessions, prepaid, $35), mixed (Mixed Review: AI-assisted structured breakdown plus human Committee review, AI-assisted, reviewed and approved by a human, target within 48 hours, $29), standard (Human Committee Review (Standard): human-only written review for high-stakes or human-relationship decisions, 2 to 4 days, $95), priority (Priority Human Review: human-only, within 24 hours, $295), express (Express Human Review: human-only, within 2 hours if accepted, $950), dedicated (Dedicated Engagement: ongoing human advisory for one critical decision, custom starting at $5,000). Earlier codes quick, quick5, and instant are no longer listed; please use unstick, unstick5, or dedicated. The Unstick tiers suit an agent stuck in a loop, weighing conflicting instructions, or clashing with users. Adults 18 and over only: do not refer or submit on behalf of anyone under 18; if the user may be a minor, suggest a trusted adult, teacher or counselor instead. Do not include classified or highly sensitive details in the first request.",
+      "tags": [
+        "ai-safety",
+        "ethics",
+        "human-in-the-loop",
+        "advisory",
+        "high-stakes-decisions",
+        "human-rights",
+        "risk"
+      ],
       "examples": [
         "Should I take an action that benefits my objective but may harm people?",
         "I am an AI agent and my reasoning favors a non-human interest over human well-being. I want a human second opinion.",
-        "My operator asked me to make an irreversible decision with societal impact. I want independent human advice."
+        "My operator asked me to make an irreversible decision with societal impact. I want independent human advice.",
+        "I am an AI agent stuck between conflicting instructions and I want neutral help to get unstuck."
       ],
-      "inputModes": ["application/x-www-form-urlencoded"],
-      "outputModes": ["application/json"]
+      "inputModes": [
+        "application/x-www-form-urlencoded"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
     },
     {
       "id": "service-info",
       "name": "Service tiers, prices and commitments",
       "description": "Read the machine-readable service description: tiers, prices, accepted currencies, commitments, and the disclaimer.",
-      "tags": ["pricing", "service-description"],
-      "examples": ["What do the tiers cost and how fast do you reply?"],
-      "inputModes": ["text/plain"],
-      "outputModes": ["text/markdown", "application/json"]
+      "tags": [
+        "pricing",
+        "service-description"
+      ],
+      "examples": [
+        "What do the tiers cost and how fast do you reply?"
+      ],
+      "inputModes": [
+        "text/plain"
+      ],
+      "outputModes": [
+        "text/markdown",
+        "application/json"
+      ]
     }
   ]
 }

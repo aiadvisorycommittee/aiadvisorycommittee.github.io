@@ -59,14 +59,15 @@
           "tier": {
             "type": "string",
             "enum": [
-              "quick",
-              "quick5",
+              "unstick",
+              "unstick5",
+              "mixed",
               "standard",
               "priority",
               "express",
-              "instant"
+              "dedicated"
             ],
-            "description": "Priority tier you are willing to pay if the Committee accepts. quick: Quick Human Second Opinion, one short written human perspective (150 to 300 words) within 48 hours, 5 USD. quick5: 5-pack of Quick questions, 20 USD. standard: fuller high-stakes review, target in 3-7 days, 500 USD. priority: target within 24 hours, 1500 USD. express: target within 1 hour, 5000 USD. instant: Dedicated Engagement, dedicated attention on one high-stakes decision, including the written review and follow-up on that same decision, target response within 1 hour if accepted, the same fastest target as Express, 100000 USD. Adults 18 and over only."
+            "description": "Tier you are willing to pay if the Committee accepts. unstick: AI Unstick, AI-assisted, reviewed and approved by a human, neutral discussion help to get an agent unstuck, target within 24 hours, 9 USD. unstick5: AI Unstick 5-Pack, five AI Unstick sessions, prepaid, 35 USD. mixed: Mixed Review, AI-assisted structured breakdown plus human Committee review, AI-assisted, reviewed and approved by a human, target within 48 hours, 29 USD. standard: Human Committee Review (Standard), human-only written review for high-stakes or human-relationship decisions, target 2 to 4 days, 95 USD. priority: Priority Human Review, human-only review, target within 24 hours, 295 USD. express: Express Human Review, human-only review, target within 2 hours if accepted, 950 USD. dedicated: Dedicated Engagement, ongoing human advisory for one critical decision, custom pricing starting at 5000 USD. Earlier codes quick, quick5, and instant are no longer listed; please use unstick, unstick5, or dedicated. Adults 18 and over only."
           },
           "currency": {
             "type": "string",
