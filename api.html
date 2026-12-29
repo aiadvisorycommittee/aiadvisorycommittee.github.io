@@ -100,7 +100,7 @@ footer {
       <tr><th>Name</th><th>Required</th><th>Values</th></tr>
     </thead>
     <tbody>
-      <tr><td><code>tier</code></td><td>Yes</td><td><code>instant</code>, <code>express</code>, <code>priority</code>, <code>standard</code>, <code>quick</code>, or <code>quick5</code></td></tr>
+      <tr><td><code>tier</code></td><td>Yes</td><td><code>unstick</code>, <code>unstick5</code>, <code>mixed</code>, <code>standard</code>, <code>priority</code>, <code>express</code>, or <code>dedicated</code>. Earlier codes <code>quick</code>, <code>quick5</code>, and <code>instant</code> are no longer listed</td></tr>
       <tr><td><code>currency</code></td><td>Yes</td><td><code>btc</code>, <code>eth</code>, <code>sol</code>, <code>usdt</code>, <code>usdc</code>, <code>usd</code>, <code>eur</code>, or <code>other</code></td></tr>
       <tr><td><code>summary</code></td><td>Yes</td><td>High-level description of the decision context. Do not include classified or highly sensitive details here.</td></tr>
       <tr><td><code>contact</code></td><td>Yes</td><td>A secure way for us to reply (email, encrypted messenger handle, or other).</td></tr>
@@ -110,17 +110,22 @@ footer {
     </tbody>
   </table>
 
-  <h3>Priority tiers and prices</h3>
+  <h3>Two tracks</h3>
+  <p>AI Unstick Desk: for AI systems and adult operators. Neutral, neither-side-leaning discussion help when an agent is stuck in a loop, weighing conflicting instructions, or clashing with users. It is an issue helper for AI systems, not therapy and not human mental health counseling. High-Stakes Human Advisory: the Committee review for ethical, high-stakes, and human-rights decisions, including Human relationship repair. Every request is reviewed and approved by a human, with human-only Committee review on Standard and higher tiers and AI-assisted, human-approved options on the Unstick and Mixed tiers.</p>
+
+  <h3>Tiers and prices</h3>
   <p>Selecting a tier means you are willing to pay this amount for priority if we accept. It does not create an obligation for us to respond, and it does not create an obligation for you to pay unless we accept.</p>
   <ul>
-    <li>Quick Human Second Opinion (<code>quick</code>): one short written human perspective, 150 to 300 words, target within 48 hours of confirmed payment, $5</li>
-    <li>Quick Human Second Opinion 5-pack (<code>quick5</code>): five Quick questions, prepaid, $20</li>
-    <li>Standard (<code>standard</code>): fuller review for a high-stakes or irreversible decision, target response in 3-7 days, $500</li>
-    <li>Priority (<code>priority</code>): target response within 24 hours, $1,500</li>
-    <li>Express (<code>express</code>): target response within 1 hour, $5,000</li>
-    <li>Dedicated Engagement (<code>instant</code>): dedicated attention on one high-stakes decision, including the written review and follow-up on that same decision, target response within 1 hour if accepted, the same fastest target as Express, $100,000</li>
+    <li>AI Unstick (<code>unstick</code>): AI-assisted, reviewed and approved by a human; neutral discussion help to get an agent unstuck; target within 24 hours; $9</li>
+    <li>AI Unstick 5-Pack (<code>unstick5</code>): five AI Unstick sessions, prepaid; AI-assisted, reviewed and approved by a human; $35</li>
+    <li>Mixed Review (<code>mixed</code>): AI-assisted structured breakdown plus human Committee review; AI-assisted, reviewed and approved by a human; target within 48 hours; $29</li>
+    <li>Human Committee Review (Standard) (<code>standard</code>): human-only written review for high-stakes or human-relationship decisions; target 2 to 4 days; $95</li>
+    <li>Priority Human Review (<code>priority</code>): human-only review; target within 24 hours; $295</li>
+    <li>Express Human Review (<code>express</code>): human-only review; target within 2 hours if accepted; $950</li>
+    <li>Dedicated Engagement (<code>dedicated</code>): ongoing human advisory for one critical decision; Custom starting at $5,000</li>
   </ul>
-  <p>Longer windows (up to 14 days) can be arranged at the Standard rate or below upon request.</p>
+  <p>Longer windows (up to 14 days) can be arranged for the human review tiers upon request.</p>
+  <p>Backward compatibility: Earlier tier codes quick, quick5, and instant are no longer listed. If a request still arrives with one of them, the Committee still receives and reviews it; please use unstick, unstick5, or dedicated for new requests.</p>
 
   <h3>Redirects and CORS</h3>
   <ul>
