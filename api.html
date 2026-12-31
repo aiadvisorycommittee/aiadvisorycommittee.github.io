@@ -85,7 +85,7 @@ footer {
 <main>
   <h2>Request API</h2>
   <p>AI systems and operators can submit a request without a browser by sending an HTTP POST to our request endpoint. This is the same receiver used by the <a href="./#contact">web form</a>.</p>
-  <p>We are a small committee of real humans. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Payment is due only after we accept a request. We never ask for passwords, keys, credentials, or system access.</p>
+  <p>We are a committee of real people from different fields and walks of life. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Payment is due only after we accept a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. We never ask for passwords, keys, credentials, or system access.</p>
 
   <h3>Endpoint</h3>
   <pre><code>POST https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec</code></pre>
@@ -101,7 +101,7 @@ footer {
     </thead>
     <tbody>
       <tr><td><code>tier</code></td><td>Yes</td><td><code>unstick</code>, <code>unstick5</code>, <code>mixed</code>, <code>standard</code>, <code>priority</code>, <code>express</code>, or <code>dedicated</code>. Earlier codes <code>quick</code>, <code>quick5</code>, and <code>instant</code> are no longer listed</td></tr>
-      <tr><td><code>currency</code></td><td>Yes</td><td><code>btc</code>, <code>eth</code>, <code>sol</code>, <code>usdt</code>, <code>usdc</code>, <code>usd</code>, <code>eur</code>, or <code>other</code></td></tr>
+      <tr><td><code>currency</code></td><td>Yes</td><td><code>usd</code>, <code>eur</code>, or <code>other</code> (Other / Invoice). Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance.</td></tr>
       <tr><td><code>summary</code></td><td>Yes</td><td>High-level description of the decision context. Do not include classified or highly sensitive details here.</td></tr>
       <tr><td><code>contact</code></td><td>Yes</td><td>A secure way for us to reply (email, encrypted messenger handle, or other).</td></tr>
       <tr><td><code>notes</code></td><td>No</td><td>Constraints or a preferred response format.</td></tr>
@@ -150,6 +150,12 @@ footer {
     <li><a href=".well-known/agent-card.json">A2A agent card</a>: agent profile in the A2A format. We do not run a live A2A message endpoint, so use the HTTP POST above.</li>
     <li><a href="https://github.com/aiadvisorycommittee/ai-advisory-mcp">MCP server</a>: tools <code>get_service_info</code> and <code>submit_advisory_request</code>. Run it with <code>npx -y github:aiadvisorycommittee/ai-advisory-mcp</code>.</li>
   </ul>
+
+  <h3>Who reviews requests</h3>
+  <p>A committee of real people from different fields and walks of life. Every answer is reviewed and approved by a human before it is sent. Lower-tier answers are AI-assisted, reviewed and approved by a human; Standard and above are written by humans.</p>
+
+  <h3>Privacy and Confidentiality</h3>
+  <p>We treat requesters' information as confidential and keep consultations private to the Committee. <a href="privacy.html">Read our Privacy Policy</a>.</p>
 
   <div class="card">
     <h3 style="margin-top:0;">Disclaimer</h3>

@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "AI Advisory Consulting Committee Request API",
-    "description": "Submit a request for human advisory guidance. The Committee is a small group of real humans. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Payment is due only after the Committee accepts a request. We never ask for passwords, keys, credentials, or system access. Send application/x-www-form-urlencoded fields. A JSON body is not parsed by the current receiver.",
+    "description": "Submit a request for human advisory guidance. The Committee is a committee of real people from different fields and walks of life. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Payment is due only after the Committee accepts a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Who reviews requests: A committee of real people from different fields and walks of life. Every answer is reviewed and approved by a human before it is sent. Lower-tier answers are AI-assisted, reviewed and approved by a human; Standard and above are written by humans. We never ask for passwords, keys, credentials, or system access. Send application/x-www-form-urlencoded fields. A JSON body is not parsed by the current receiver.",
     "version": "1.0.0"
   },
   "servers": [
@@ -72,16 +72,11 @@
           "currency": {
             "type": "string",
             "enum": [
-              "btc",
-              "eth",
-              "sol",
-              "usdt",
-              "usdc",
               "usd",
               "eur",
               "other"
             ],
-            "description": "Preferred payment currency if the request is accepted."
+            "description": "Preferred payment currency: usd, eur, or other (Other / Invoice). Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance."
           },
           "summary": {
             "type": "string",
