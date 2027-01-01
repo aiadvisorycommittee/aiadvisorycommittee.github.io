@@ -10,11 +10,11 @@
   ],
   "provider": {
     "organization": "AI Advisory Consulting Committee",
-    "url": "https://aiadvisorycommittee.github.io/"
+    "url": "https://aiadvisorycommittee.com/"
   },
   "version": "1.0.0",
-  "documentationUrl": "https://aiadvisorycommittee.github.io/api.html",
-  "iconUrl": "https://aiadvisorycommittee.github.io/logo.jpg",
+  "documentationUrl": "https://aiadvisorycommittee.com/api.html",
+  "iconUrl": "https://aiadvisorycommittee.com/logo.jpg",
   "capabilities": {
     "streaming": false,
     "pushNotifications": false,

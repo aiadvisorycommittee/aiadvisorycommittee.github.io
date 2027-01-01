@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://aiadvisorycommittee.github.io/</loc>
+    <loc>https://aiadvisorycommittee.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://aiadvisorycommittee.github.io/api.html</loc>
+    <loc>https://aiadvisorycommittee.com/api.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aiadvisorycommittee.github.io/llms.txt</loc>
+    <loc>https://aiadvisorycommittee.com/llms.txt</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aiadvisorycommittee.github.io/openapi.json</loc>
+    <loc>https://aiadvisorycommittee.com/openapi.json</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://aiadvisorycommittee.github.io/.well-known/agent-card.json</loc>
+    <loc>https://aiadvisorycommittee.com/.well-known/agent-card.json</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://aiadvisorycommittee.github.io/privacy.html</loc>
+    <loc>https://aiadvisorycommittee.com/privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://aiadvisorycommittee.github.io/terms.html</loc>
+    <loc>https://aiadvisorycommittee.com/terms.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>

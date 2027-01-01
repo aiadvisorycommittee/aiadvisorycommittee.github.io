@@ -19,4 +19,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://aiadvisorycommittee.github.io/sitemap.xml
+Sitemap: https://aiadvisorycommittee.com/sitemap.xml
